@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0fafa;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+body {
+    background: #f4f4f4;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-area img {
+  width: 45px;
+}
+
+.logo-text {
+  font-family: 'DM Serif Display', serif;
+  font-size: 22px;
+  color: #2f6f6d;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #2f6f6d;
+    font-size: 14px;
+}
+
+.main-logo {
+    max-width: 65px; 
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.footer-logo {
+    max-width: 50px;
+    height: auto;
+    object-fit: contain;
+    filter: brightness(0) invert(1); 
+}
+
+.profile-pic {
+    width: 45px; 
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #e0e0e0;
+}
+
+
+.navbar {
+    background-color: #d1eded;
+    padding: 10px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 550;
+    letter-spacing: 1.5px;
+    font-size: 14px;
+    color: #2f6f6c;
+    text-decoration: none;
+}
+
+.chat-header {
+    background-color: #ffffff;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.doctor-name {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #1a1a1a;
+    letter-spacing: -0.5px;
+}
+
+.back-arrow {
+    color: #333;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.video-icon {
+    color: #5ba3a3;
+    font-size: 38px;
+    cursor: pointer;
+}
+
+
+.chat-container {
+    flex: 1;
+    padding: 30px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow-y: auto;
+}
+
+.message {
+    padding: 12px 20px;
+    font-size: 14.5px;
+    line-height: 1.5;
+}
+
+.received {
+    background-color: #ffffff;
+    align-self: flex-start;
+    color: #0a4545;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.welcome-pill {
+    border-radius: 0 25px 25px 0;
+    font-weight: 700;
+    border-left: 4px solid #9cd3d3;
+}
+
+.intro-box {
+    border-radius: 12px;
+    max-width: 400px;
+    font-weight: 500;
+}
+
+.sent-box {
+    background-color: #9cd3d3;
+    align-self: flex-end;
+    width: 320px;
+    height: 100px;
+    border-radius: 15px 0 15px 15px;
+    padding: 15px;
+    margin-top: 10px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.dots {
+    color: #0a4545;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.input-area {
+    padding: 20px 60px;
+}
+
+.input-wrapper {
+    background: white;
+    border-radius: 30px;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.input-wrapper input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 15px;
+    color: #777;
+}
+
+.input-icons {
+    display: flex;
+    gap: 15px;
+    color: #447a7a;
+}
+
+.input-icons i {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: #163636;
+    color: white;
+    padding: 20px 60px;
+}
+
+.logo-footer {
+    width: 40px;
+    filter: none;
+    opacity: 1;
+    mix-blend-mode: normal;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer p {
+    font-size: 12px;
+    font-weight: 400;
+    opacity: 0.7;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons i {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.footer-right a {
+    color: white;
+    margin-left: 15px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer-right a:hover {
+    color: #a8d5d2;
+}
+
+footer{
+    background:#2f6f6f;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 30px;
+}
+
+.logo-footer{
+    width:40px;
+}
+
+.icons i{
+    margin-left:15px;
+    font-size:18px;
+    color:white;
+}
+

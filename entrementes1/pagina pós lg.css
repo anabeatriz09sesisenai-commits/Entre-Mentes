@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-area img {
+  width: 45px;
+}
+
+.logo-text {
+  font-family: 'DM Serif Display', serif;
+  font-size: 22px;
+  color: #2f6f6d;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #2f6f6d;
+    font-size: 14px;
+}
+
+.hero {
+    width: 80%;
+    margin: 40px auto;
+    background: #b7d9d6;
+    border-radius: 25px;
+    padding: 40px 90px 40px 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.hero-text {
+    width: 100%;
+    color: #1f3f3e;
+}
+
+.hero-text p {
+    margin-bottom: 50px;
+}
+
+.hero button {
+    background: #2f6f6d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hero-icon {
+    width: 300px;
+}
+
+.cards {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.info {
+    width: 60%;
+}
+
+.info h2 {
+    color: #1f3f3e;
+}
+
+.info span {
+    display: block;
+    margin-bottom: 20px;
+    color: #777;
+}
+
+.info ul {
+    list-style: none;
+}
+
+.info li {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.info button {
+    margin-top: 15px;
+    background: #2f6f6d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.foto {
+    width: 180px;
+    border-radius: 15px;
+}
+
+footer {
+  background-color: #1f5b59;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left img {
+  width: 40px;
+}
+
+.footer-center {
+  font-size: 14px;
+}
+
+.footer-right {
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+}
+
+.footer-right i {
+  cursor: pointer;
+}
+
+.footer-right a {
+    color: white;
+    margin-left: 15px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer-right a:hover {
+    color: #a8d5d2;
+}
